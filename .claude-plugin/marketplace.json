@@ -1,0 +1,15 @@
+{
+  "name": "decompose-mvikotlin-skill",
+  "description": "Decompose + MVIKotlin skills for Kotlin Multiplatform.",
+  "owner": {
+    "name": "Otabek Pirnazarov",
+    "url": "https://github.com/P1rnazarov"
+  },
+  "plugins": [
+    {
+      "name": "decompose-mvikotlin",
+      "source": "./",
+      "description": "Decompose + MVIKotlin expert skill — components, navigation, MVI stores, Compose & SwiftUI."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "decompose-mvikotlin",
+  "version": "1.0.0",
+  "description": "Decompose + MVIKotlin expert skill for Kotlin Multiplatform — components, navigation (Child Stack/Slot/Pages), MVI stores, Compose & SwiftUI integration, code review mode.",
+  "author": {
+    "name": "Otabek Pirnazarov",
+    "url": "https://github.com/P1rnazarov"
+  },
+  "homepage": "https://github.com/P1rnazarov/decompose-mvikotlin-skill",
+  "repository": "https://github.com/P1rnazarov/decompose-mvikotlin-skill",
+  "license": "MIT",
+  "keywords": [
+    "kotlin-multiplatform",
+    "decompose",
+    "mvikotlin",
+    "compose-multiplatform",
+    "swiftui",
+    "mvi",
+    "navigation"
+  ]
+}
